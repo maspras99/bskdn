@@ -1,0 +1,11 @@
+# Library utama untuk dashboard web
+streamlit>=1.30.0
+
+# Library untuk pengolahan data
+pandas>=2.0.0
+
+# Library untuk visualisasi grafik radar dan metrik
+plotly>=5.18.0
+
+# Library untuk pemrosesan angka (opsional namun direkomendasikan)
+numpy>=1.24.0
